@@ -11,7 +11,7 @@ const exportsMap = {
     ".": {
         types: "./types/index.d.ts",
         import: "./dist/a2bei4.utils.esm.js",
-        require: "./dist/a2bei4.utils.cjs.js"
+        require: "./dist/a2bei4.utils.cjs"
     }
 };
 jsFileNames.forEach((name) => {

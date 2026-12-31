@@ -4,7 +4,7 @@
     "description": "🧰 零依赖、ESM 的 JS 业务工具箱：数组乱序/深浅克隆、防抖节流、URL/query 解析、Date/时长格式化、随机汉字/字母、文件下载、事件总线、UUID/分布式短 ID、树结构互转等 40+ 常用函数 & 类，Tree-Shaking 友好。",
     "private": false,
     "type": "module",
-    "main": "dist/a2bei4.utils.cjs.js",
+    "main": "dist/a2bei4.utils.cjs",
     "module": "dist/a2bei4.utils.esm.js",
     "unpkg": "dist/a2bei4.utils.umd.min.js",
     "jsdelivr": "dist/a2bei4.utils.umd.min.js",
@@ -13,7 +13,7 @@
         ".": {
             "types": "./types/index.d.ts",
             "import": "./dist/a2bei4.utils.esm.js",
-            "require": "./dist/a2bei4.utils.cjs.js"
+            "require": "./dist/a2bei4.utils.cjs"
         },
         "./arr": {
             "types": "./types/arr.d.ts",

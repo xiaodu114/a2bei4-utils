@@ -32,17 +32,17 @@ const plugins = () => [
 
 /* 1. 主包多格式 */
 const mainConfigs = [
-    { format: "es", minify: false, suffix: "esm" },
-    { format: "es", minify: true, suffix: "esm.min" },
+    { format: "es", minify: false, suffix: "esm.js" },
+    { format: "es", minify: true, suffix: "esm.min.js" },
     { format: "cjs", minify: false, suffix: "cjs" },
-    { format: "cjs", minify: true, suffix: "cjs.min" },
-    { format: "umd", minify: false, suffix: "umd", name },
-    { format: "umd", minify: true, suffix: "umd.min", name }
+    { format: "cjs", minify: true, suffix: "min.cjs" },
+    { format: "umd", minify: false, suffix: "umd.js", name },
+    { format: "umd", minify: true, suffix: "umd.min.js", name }
 ].map(({ format, minify, suffix, name: n }) => ({
     input,
     external,
     output: {
-        file: `dist/a2bei4.utils.${suffix}.js`,
+        file: `dist/a2bei4.utils.${suffix}`,
         format,
         name: n,
         sourcemap: true,
